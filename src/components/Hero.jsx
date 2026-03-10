@@ -1,5 +1,4 @@
 import React from "react";
-import { Phone } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 
 function Hero() {
