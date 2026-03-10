@@ -21,7 +21,6 @@ function TopBar() {
             Book Free Consultation
           </button>
 
-          {/* <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis, quod!</p> */}
 
         </div>
       </div>
